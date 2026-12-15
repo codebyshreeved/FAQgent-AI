@@ -83,20 +83,7 @@ FAQgent-AI/
 
 A local `.streamlit/secrets.toml` file is used for API credentials and must not be committed to GitHub.
 
-## 7. Application Screenshots
-
-<!-- Upload actual screenshots to the screenshots/ folder, then uncomment the relevant Markdown lines below. -->
-
-<!-- ### Chat Interface
-![Chat interface](screenshots/chat-interface.png)
-
-### AI-powered FAQ Response
-![FAQ response](screenshots/faq-response.png)
-
-### Order Tracking
-![Order tracking](screenshots/order-tracking.png) -->
-
-## 8. Quick Start (Run Locally)
+## 7. Quick Start (Run Locally)
 
 ### Prerequisites
 
@@ -153,7 +140,7 @@ streamlit run app.py
 
 Open `http://localhost:8501` in your browser.
 
-## 9. Deployment Summary
+## 8. Deployment Summary
 
 The application is deployed using Streamlit Community Cloud with GitHub as the source repository.
 
@@ -168,7 +155,7 @@ The application is deployed using Streamlit Community Cloud with GitHub as the s
 
 The deployment uses the same application code and JSON datasets as the local version. API credentials are configured separately through Streamlit Cloud Secrets rather than stored in the public repository.
 
-## 10. Group Contribution 
+## 9. Group Contribution 
 
 This project was developed collaboratively by two team members as part of a college mini-project.
 
