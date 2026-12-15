@@ -3,10 +3,6 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white) ![Gemini API](https://img.shields.io/badge/Google-Gemini%20API-4285F4) ![JSON](https://img.shields.io/badge/Data-JSON-555555) ![HTTPX](https://img.shields.io/badge/HTTP-HTTPX-blue)
 
-A conversational customer support assistant that combines generative AI with rule-based order tracking to answer food delivery queries.
-
-**Live Demo:** [Open FAQgent AI](REPLACE_WITH_STREAMLIT_APP_URL)
-
 ## 1. Project Overview
 
 FAQgent AI is a college mini-project developed by a team of two members to demonstrate how AI can simplify customer support for food delivery services. Customers often need quick answers about order status, cancellations, refunds, payments and delivery policies.
